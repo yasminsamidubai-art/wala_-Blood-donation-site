@@ -1,0 +1,381 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Arial', sans-serif;
+    background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+    direction: rtl;
+    line-height: 1.6;
+}
+
+/* الهيدر */
+header {
+    background: linear-gradient(90deg, #d32f2f, #b71c1c);
+    color: white;
+    padding: 1rem 2rem;
+    display: flex;
+
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.site-name {
+    font-size: 2rem;
+    font-weight: bold;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 2rem;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    padding: 0.5rem 1rem;
+
+    border-radius: 5px;
+    transition: all 0.3s ease;
+}
+
+nav a:hover {
+    background: rgba(255, 255, 255, 0.2);
+    transform: translateY(-2px);
+}
+
+/* الكونتينر الرئيسي */
+.container {
+    display: flex;
+    min-height: 80vh;
+    padding: 2rem;
+    gap: 2rem;
+    max-width: 1400px;
+    margin: 0 auto;
+}
+
+.left-side {
+    flex: 1;
+
+    background: white;
+    padding: 2rem;
+    border-radius: 15px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+}
+
+.right-side {
+    flex: 0 0 400px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.right-side img {
+    width: 100%;
+    height: 400px;
+    object-fit: cover;
+    border-radius: 15px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+}
+
+/* الصفحة الرئيسية */
+/*.image-gallery {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 1.5rem;
+    margin-top: 2rem;
+}
+
+.image-item img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 10px;
+    transition: transform 0.3s ease;
+}
+
+.image-item img:hover {
+    transform: scale(1.05);
+}
+
+/* نماذج */
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+label {
+    font-weight: bold;
+    color: #d32f2f;
+}
+
+input,
+select {
+    padding: 0.8rem;
+    border: 2px solid #e0e0e0;
+    border-radius: 8px;
+    font-size: 1rem;
+    transition: border-color 0.3s ease;
+}
+
+input:focus,
+select:focus {
+
+    outline: none;
+    border-color: #d32f2f;
+}
+
+.red-btn {
+    background: linear-gradient(45deg, #d32f2f, #f44336);
+    color: white;
+    padding: 1rem 2rem;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 1.1rem;
+    transition: all 0.3s ease;
+}
+
+.red-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(213, 47, 47, 0.4);
+}
+
+
+/* جدول الحالات */
+.case-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 1.5rem;
+    margin-top: 2rem;
+}
+
+.case-card {
+    background: white;
+    padding: 1.5rem;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    border-right: 4px solid #d32f2f;
+    transition: transform 0.3s ease;
+}
+
+.case-card:hover {
+    transform: translateY(-5px);
+
+}
+
+/* جدول فصائل الدم */
+.blood-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 2rem;
+    background: white;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+.blood-table th,
+.blood-table td {
+    padding: 1rem;
+    text-align: center;
+    border: 1px solid #e0e0e0;
+}
+
+.blood-table th {
+    background: #d32f2f;
+
+    color: white;
+}
+
+.blood-table tr:nth-child(even) {
+    background: #f9f9f9;
+}
+
+/* صفحة التواصل */
+.contact-info p {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    margin: 1rem 0;
+    padding: 0.8rem;
+    background: #f8f9fa;
+    border-radius: 8px;
+}
+
+.contact-info i {
+    color: #d32f2f;
+    font-size: 1.2rem;
+
+}
+
+/* صفحة تسجيل الدخول */
+.login-form {
+    background: white;
+    padding: 2rem;
+    border-radius: 15px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+    max-width: 400px;
+    margin: 2rem auto;
+}
+
+.input-group {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    margin-bottom: 1rem;
+}
+
+.input-group i {
+    color: #d32f2f;
+
+    font-size: 1.2rem;
+}
+
+
+/* القرآن */
+.quran {
+    text-align: center;
+    margin: 2rem 0;
+    padding: 2rem;
+    background: linear-gradient(45deg, #d32f2f, #f44336);
+    color: white;
+    border-radius: 10px;
+}
+
+
+.quran h1 {
+    font-size: 1.5rem;
+    margin-bottom: 1rem;
+}
+
+/* التكيف مع الجوال */
+@media (max-width: 768px) {
+    .container {
+        flex-direction: column;
+        padding: 1rem;
+    }
+
+    .right-side {
+        flex: none;
+        margin-top: 2rem;
+    }
+
+    nav ul {
+        flex-direction: column;
+        gap: 1rem;
+
+    }
+
+    header {
+        flex-direction: column;
+        text-align: center;
+    }
+}
+
+
+/*جدييد تنسيق*/
+
+/* إحصائيات */
+.stats {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 1rem;
+    margin: 2rem 0;
+}
+
+.stat-item {
+    text-align: center;
+    padding: 1rem;
+    background: #f8f9fa;
+    border-radius: 10px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+}
+
+.stat-item h3 {
+    color: #d32f2f;
+    margin-bottom: 0.5rem;
+}
+
+/* السلايدر */
+#wowslider-container {
+    margin: 2rem 0;
+    position: relative;
+}
+
+.ws_images {
+    position: relative;
+    height: 400px;
+    overflow: hidden;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.ws_slide {
+    position: absolute;
+
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    opacity: 0;
+    transition: opacity 0.5s ease-in-out;
+}
+
+.ws_slide:first-child {
+    opacity: 1;
+}
+
+.ws_slide img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.ws_bullets {
+    text-align: center;
+    margin-top: 10px;
+
+}
+
+.ws_bullets a {
+    text-decoration: none;
+    color: #ccc;
+    font-size: 1.5rem;
+    margin: 0 5px;
+    transition: color 0.3s;
+}
+
+.ws_bullets a:hover {
+    color: #d32f2f;
+}
+
+.ws_slide {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    display: none;
+    /* تغيير من opacity إلى display */
+}
+
+.ws_slide:first-child {
+    display: flex;
+    /* تغيير من opacity إلى display */
+
+}
+
+.ws_images {
+    position: relative;
+    height: 400px;
+    overflow: hidden;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
